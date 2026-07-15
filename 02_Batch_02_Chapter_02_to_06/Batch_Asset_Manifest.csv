@@ -1,0 +1,40 @@
+Asset ID,Name,Type,Notes,Final Path,Proxy Status
+CHR-DOPPEL-001,SKM_Doppelganger,Skeletal,Will mesh variant + M_Doppel_Eyes/ash veining; unkillable NamedTarget,/Game/Willpower/Characters/Enemies/Doppelganger/,PROXY_PENDING_ENGINE
+CHR-GRACE-010,SKM_Grace_Older,Skeletal,C02 single scene; shares child head topology; reduced budget,/Game/Willpower/Characters/Grace/Older/,EXT_SPEC_ONLY
+CHR-STRANGER-001,SKM_Stranger_C02,Skeletal,C02 false-future walker; background fidelity,/Game/Willpower/Characters/Crowds/,EXT_SPEC_ONLY
+CHR-ARTHUR-001,SKM_Arthur,Skeletal,Hero companion; road-worn coat; kukri socket hip_r; facial rig,/Game/Willpower/Characters/Allies/Arthur/,PROXY_PENDING_ENGINE
+CHR-MILES-001,SKM_Miles,Skeletal,Seated rig ONLY (no standing pose authored); tremor additive; blanket cloth LOD0,/Game/Willpower/Characters/Enemies/Miles/,EXT_SPEC_ONLY
+CHR-REGINALD-001,SKM_Reginald,Skeletal,Dark green suit; silver hair; front-lit staging,/Game/Willpower/Characters/Enemies/Reginald/,EXT_SPEC_ONLY
+CHR-BLAKE-001,SKM_Blake,Skeletal,Hero antagonist; per Dr. Cecilia Blake.md: pale blond drawn back / glasses / sunspots / white coat,/Game/Willpower/Characters/Enemies/Blake/,PROXY_PENDING_ENGINE
+CHR-NIKKI-001,SKM_Nikki,Skeletal,Patched vest / fingerless gloves / cropped dark hair / green-stained boots,/Game/Willpower/Characters/Allies/Nikki/,PROXY_PENDING_ENGINE
+CHR-JONAS-001,SKM_Jonas,Skeletal,C05 porch scene; 51yo Feeder subtle veining,/Game/Willpower/Characters/Crowds/,EXT_SPEC_ONLY
+CHR-HANK-001,SKM_Hank,Skeletal,C05 porch scene; mechanic,/Game/Willpower/Characters/Crowds/,EXT_SPEC_ONLY
+CHR-LONGARM-001,SKM_Feeder_LongArm,Skeletal,Quadruped-capable rig; backward joints; 7ft rise; shared C04/C05,/Game/Willpower/Characters/Enemies/LongArm/,PROXY_PENDING_ENGINE
+CHR-BEHEMOTH-001,SKM_Feeder_Behemoth,Skeletal,Gray armored plating; 2 variants; gameplay+sequence shared skeleton,/Game/Willpower/Characters/Enemies/Behemoth/,PROXY_PENDING_ENGINE
+CHR-WEAVER-001,SKM_Feeder_Weaver,Skeletal,Thin/fast; curtain-entry anim set,/Game/Willpower/Characters/Enemies/Weaver/,PROXY_PENDING_ENGINE
+CHR-ROAMER-001,SKM_Infected_Roamer,Skeletal,C04 set (station man / feeder woman / runner variants),/Game/Willpower/Characters/Enemies/Roamers/,PROXY_PENDING_ENGINE
+CHR-CROWD-NO-001,New Ogden set,Skeletal,Nurse / guards / civilians (loops only),/Game/Willpower/Characters/Crowds/NewOgden/,EXT_SPEC_ONLY
+ENV-C02-001,Mindscape street kit,Static/Materials,Breathing walls WPO; skin pavement subsurface; bent streetlight splines,/Game/Willpower/Environments/Mindscape/,PROXY_PENDING_ENGINE
+ENV-C02-002,White room recipe,Level content,Fog 0.9 + unbounded floor; no sky,/Game/Willpower/Maps/Chapter02/,DATA
+ENV-C04-001,Gas station + dumpster set,Static,BP_HideDumpster interior camera volume; leaning pump,/Game/Willpower/Environments/RoadEast/,PROXY_PENDING_ENGINE
+ENV-C04-002,Camp/wash/basin set,Static+matte,BP_CampSite sockets; basin-town matte MT_C04_BasinTown,/Game/Willpower/Environments/RoadEast/,PROXY_PENDING_ENGINE
+ENV-C05-001,Syndicate tower kit,Static,Office slit-window matte; concrete desk; one chair; kill-lane exterior,/Game/Willpower/Environments/SyndicateTower/,PROXY_PENDING_ENGINE
+ENV-C05-002,Blue corridor + Miles suite,Static,Carpet/warm-light material set; wheelchair SM_Wheelchair_Miles,/Game/Willpower/Environments/SyndicateTower/Suite/,PROXY_PENDING_ENGINE
+ENV-C05-003,Jonas porch set,Static,Dead pumps; DCL_C05_RationSign verbatim decal; chalk-line queue ground,/Game/Willpower/Environments/Settlement/,EXT_SPEC_ONLY
+ENV-C05-004,New Ogden gate/walls,Static+matte,Welded-vehicle perimeter; parapet positions,/Game/Willpower/Environments/NewOgden/,PROXY_PENDING_ENGINE
+ENV-C06-001,Clinic interior,Static,Cot/IV/cabinet fold-state/breakwall panel/doorframe tear states — pre-authored destruction,/Game/Willpower/Environments/NewOgden/Clinic/,PROXY_PENDING_ENGINE
+ENV-C06-002,Market street set,Static,Pharmacy/salvage dressing; alarm speakers,/Game/Willpower/Environments/NewOgden/Market/,PROXY_PENDING_ENGINE
+ENV-C06-003,Shop hero set,Static,Crowned-slug sign; jar walls; mushroom trays M_Mushroom_Glow; strip curtain; knob panel,/Game/Willpower/Environments/NewOgden/Shop/,PROXY_PENDING_ENGINE
+PRP-PIN-001,SK_Pin_Gold + red cluster set,Skeletal micro,Placement montage; map-wall sockets,/Game/Willpower/Props/SynMapWall/,PROXY_PENDING_ENGINE
+PRP-FLOWER-001,Prop_Flower,Static,Desert gold; fresh/wilted material states; Grace hair socket,/Game/Willpower/Props/,PROXY_PENDING_ENGINE
+PRP-KUKRI-001,Prop_Kukri,Static,Arthur hip_r socket; sequence-only draw states,/Game/Willpower/Props/Arthur/,PROXY_PENDING_ENGINE
+PRP-PACKS-001,Canvas packs x2,Static,Contents per manuscript list (C06); carried into C07,/Game/Willpower/Props/,PROXY_PENDING_ENGINE
+PRP-MISC-B2,Canteen/notebook/bean tin/radio/cup/IV set,Static,Camp + clinic vignette props,/Game/Willpower/Props/,PROXY_PENDING_ENGINE
+MEC-TUNNEL-001,BP_TunnelMechanism,Blueprint actor,Knob order 1-3-press2-4; shelf track; seal event,/Game/Willpower/Gameplay/Interaction/,DATA
+MAT-WILLPLATE-001,M_Will_BehemothPlating,Material+MPC,Single param collection shared gameplay/cinematic,/Game/Willpower/Materials/Will/,PROXY_PENDING_ENGINE
+VFX-B2-001,NS_C02_GriefDissolve / NS_C06_SameWires / shimmer / dust plume,Niagara,Per cinematics specs,/Game/Willpower/VFX/,PROXY_PENDING_ENGINE
+MED-C03-001,Doctrine plates x4,Media,EXT renders: riot board / convoy map / gate guard / silent radio,/Game/Willpower/Cinematics/Chapter03/Media/,EXT_SPEC_ONLY
+MED-C06-001,Tablet-Blake plate,Media,EXT render for CS_C06_070,/Game/Willpower/Cinematics/Chapter06/Media/,EXT_SPEC_ONLY
+ANM-B2-001,Combat/finisher/lope/hand-snap/camp sets,Animation,EXT mocap-or-keyframe; list per cinematics docs,/Game/Willpower/Animation/,EXT_SPEC_ONLY
+AUD-B2-001,AUD-C02..C06 sets + MS_Doppel_Voice + score cues,Audio,EXT records; MetaSound patches DATA,/Game/Willpower/Audio/,EXT_SPEC_ONLY
+DAT-B2-001,DT_Scenes/Subtitles C02-C06; DT_C02_MirrorRules; DT_CampVignettes; flag rows; PCG params,Data,Authorable from these docs mechanically,/Game/Willpower/Data/,DATA

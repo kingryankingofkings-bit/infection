@@ -1,0 +1,26 @@
+Asset ID,Name,Type,Notes,Final Path,Proxy Status
+CHR-WILL-001,SKM_Will,Skeletal,Proxy: UE Manny retint + CarrySocket,/Game/Willpower/Characters/Will/,PROXY_PENDING_ENGINE
+CHR-GRACE-001,SKM_Grace,Skeletal,Proxy: child greybox 115cm,/Game/Willpower/Characters/Grace/,PROXY_PENDING_ENGINE
+CHR-VERONICA-001,SKM_Veronica,Skeletal,Proxy + turned variant,/Game/Willpower/Characters/Veronica/,PROXY_PENDING_ENGINE
+CHR-LEO-001,Leo prop set (sling+cap),Static,Cap hero prop; no infant mesh ever,/Game/Willpower/Props/,PROXY_PENDING_ENGINE
+CHR-MIRA-001,SKM_Mira,Skeletal,Signing scene,/Game/Willpower/Characters/Allies/,PROXY_PENDING_ENGINE
+CHR-FEEDER-001,SKM_FeederRep,Skeletal,Signing scene; tremor additive,/Game/Willpower/Characters/Allies/,PROXY_PENDING_ENGINE
+CHR-MARCUS-001,SKM_Marcus,Skeletal,Silhouette-lit only in C01,/Game/Willpower/Characters/Enemies/,PROXY_PENDING_ENGINE
+CHR-VECTOR-001,SKM_VectorMan,Skeletal,"Gray windbreaker, gloves",/Game/Willpower/Characters/Enemies/,PROXY_PENDING_ENGINE
+CHR-INFECTED-SET-001,Infected variants x8,Skeletal,"Incl. frenzied woman, Michael, Tommy-silhouette",/Game/Willpower/Characters/Enemies/,PROXY_PENDING_ENGINE
+CHR-CROWD-001,Crowd pack,Skeletal/Card,<=40 festival + dream cards,/Game/Willpower/Characters/Crowds/,PROXY_PENDING_ENGINE
+SET-PRE-001,Signing hall,Environment,14x9x4.5m greybox,/Game/Willpower/Environments/Prelude/,PROXY_PENDING_ENGINE
+SET-C01-001,Power house,Environment,Full interior + 3 dressing states,/Game/Willpower/Environments/Chapter01/,PROXY_PENDING_ENGINE
+SET-C01-002,Festival,Environment,6-block loop + rides + booths,/Game/Willpower/Environments/Chapter01/,PROXY_PENDING_ENGINE
+SET-C01-003,Streets,Environment,320m corridor + vignette alcoves,/Game/Willpower/Environments/Chapter01/,PROXY_PENDING_ENGINE
+SET-C01-004,Edge,Environment,Field pocket + burning skyline,/Game/Willpower/Environments/Chapter01/,PROXY_PENDING_ENGINE
+SET-C01-005,Dream cage + Syndicate office,Environment,Two cinematic sets,/Game/Willpower/Environments/Chapter01/,PROXY_PENDING_ENGINE
+PROP-TIGER-001,SM_Tiger,Static,Protected object; bDropAllowed=false,/Game/Willpower/Props/,PROXY_PENDING_ENGINE
+PROP-TABLELEG-001,SM_TableLeg,Static,Breakaway pair,/Game/Willpower/Props/,PROXY_PENDING_ENGINE
+PROP-PHONE-001,SM_Phone + MI_PhoneTimer,Static/Material,Timer-driven emissive,/Game/Willpower/Props/,PROXY_PENDING_ENGINE
+PROP-CAP-001,SM_BlueCap,Static,Grief anchor hero prop,/Game/Willpower/Props/,PROXY_PENDING_ENGINE
+AUD-SET-PRE,AUD_PRE_001..007,Audio,Prelude beds/VO stubs,/Game/Willpower/Audio/Prelude/,PROXY_PENDING_ENGINE
+AUD-SET-C01,AUD_C01_001..030,Audio,C01 beds/cues/score stems/VO,/Game/Willpower/Audio/Chapter01/,PROXY_PENDING_ENGINE
+VFX-SET-01,NS_ 8 systems,Niagara,Per VFX list incl. NS_WoundKnit,/Game/Willpower/VFX/,PROXY_PENDING_ENGINE
+ANIM-SET-01,A_WILL/A_GRACE/A_VER/A_INF sets,Animation,Blockouts + production mocap list,/Game/Willpower/Animation/,PROXY_PENDING_ENGINE
+UI-SET-01,Fonts/cards/glyphs,UI,"Timer font, subtitle fonts, prompts",/Game/Willpower/UI/Art/,PROXY_PENDING_ENGINE

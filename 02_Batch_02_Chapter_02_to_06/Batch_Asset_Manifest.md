@@ -1,0 +1,14 @@
+# Batch 2 Asset Manifest
+
+Row data: `Batch_Asset_Manifest.csv`. Every asset referenced by Batch 2 implementation/cinematics docs has a row. `PROXY` = runnable placeholder specified for the dev build; `EXT` = external production dependency (binary content not producible in this environment) with full replacement spec per §3.7; `DATA` = text-authorable in-engine. No asset below is claimed to exist yet — the engine project is specification-stage (UE5 absent).
+
+## Categories (summary)
+- **Characters (EXT rigs/meshes, PROXY paths defined):** CHR_Doppelganger (Will-mesh variant + black-eye/ash materials), CHR_Grace_Older (single-scene, reduced budget), CHR_Stranger_C02, CHR_Veronica_False (C01 Veronica reuse + warm variant), CHR_Arthur (hero companion — full spec: rig, facial, kukri prop), CHR_Miles (seated rig + tremor additive), CHR_Reginald, CHR_Blake (hero mid-game antagonist), CHR_Nikki, CHR_Jonas, CHR_Hank, CHR_BleederWoman, CHR_LongArmFeeder (quadruped-capable rig, shared C04/C05), CHR_Feeder_Behemoth ×2 variants, CHR_Feeder_Weaver, CHR_Infected_Roamer set, New Ogden guards/nurse/civilian set.
+- **Environments:** mindscape kit (breathing street, white room, arena expansion, highway corridor), MAP_C04 road corridor set (gas station, dumpster, camps, washes, basin-town matte), MAP_C05 tower interior kit (office window-slit matte, blue corridor/suite, porch set + ration-sign decal, New Ogden gate/walls), MAP_C06 (clinic interior + destructibles, market street, shop hero set, tunnel mouth).
+- **Hero props:** SM_SynMapWall pin rig (gold pin `SK_Pin_Gold`, red-cluster set), Prop_Flower (desert gold, fresh/wilted states), Prop_Tiger (Batch 1, reused), kukri, canteen, notebook, bean tin, radio, chipped cup, IV set, canvas packs ×2 (contents per manuscript list), four-knob tunnel mechanism, crowned-slug shop sign, jar/mushroom-tray sets.
+- **Materials/VFX:** M_Mindscape_* set, M_Doppel_Eyes/Heal, M_Will_BehemothPlating (+parameter collection), NS_C02_GriefDissolve, NS_C06_SameWires, heat-shimmer, dust-plume, media plates MED-C03-001..004 / MED-C06-001 (EXT renders).
+- **Animation (EXT):** mirror-fight counter set, finisher set (neck twist, choke, elbow chain, doorframe drive/throw, face-first), quadruped lope, Miles hand-snap 2-pose, carry/crawl reuse (Batch 1), camp/sit/story gesture set, Behemoth expression widen additive.
+- **Audio (EXT records, spec'd):** AUD-C02-001…, AUD-C03-001…, AUD-C04-001…, AUD-C05-001…, AUD-C06-001… per chapter docs; MS_Doppel_Voice MetaSound patch; score cues (web/empire/brothers/flower themes).
+- **DATA (authorable):** DT_Scenes_C02…C06, DT_Subtitles_C02…C06, DT_C02_MirrorRules, DT_CampVignettes_C04/05, objective tables, flag registry rows, PCG graph parameter sets.
+
+Full per-asset fields (ID, type, purpose, source anchor, path, budget, LOD/Nanite, import settings, proxy path, replacement procedure, validation) are in the CSV.

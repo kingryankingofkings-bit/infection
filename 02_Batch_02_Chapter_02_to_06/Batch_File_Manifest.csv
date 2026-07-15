@@ -1,0 +1,53 @@
+Path (relative to workspace root),Status,Type,Bytes,SHA1-10
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Asset_Manifest.csv,NEWLY CREATED,csv,6077,c048af339b
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Asset_Manifest.md,NEWLY CREATED,md,2922,c89f720fed
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Canon_Audit.md,NEWLY CREATED,md,4129,881f2c8ed1
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Dependency_Map.md,NEWLY CREATED,md,2839,296b06c2fd
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Overview.md,NEWLY CREATED,md,2278,181aa5da07
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Risk_Register.md,NEWLY CREATED,md,2730,e5588f10dc
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Source_Coverage.csv,NEWLY CREATED,csv,64819,f7d792b430
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Source_Coverage.md,NEWLY CREATED,md,1349,743a6f745b
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Test_Plan.md,NEWLY CREATED,md,8510,75d9f039ed
+Documentation\02_Batch_02_Chapter_02_to_06\Batch_Test_Results.md,NEWLY CREATED,md,1671,e83363c719
+Documentation\02_Batch_02_Chapter_02_to_06\Chapters\Chapter_02_Implementation.md,NEWLY CREATED,md,9022,e0feba70e8
+Documentation\02_Batch_02_Chapter_02_to_06\Chapters\Chapter_03_Implementation.md,NEWLY CREATED,md,5533,577cb8361f
+Documentation\02_Batch_02_Chapter_02_to_06\Chapters\Chapter_04_Implementation.md,NEWLY CREATED,md,13749,2bad26d767
+Documentation\02_Batch_02_Chapter_02_to_06\Chapters\Chapter_05_Implementation.md,NEWLY CREATED,md,12259,bfd36e222a
+Documentation\02_Batch_02_Chapter_02_to_06\Chapters\Chapter_06_Implementation.md,NEWLY CREATED,md,12537,372379cf0a
+Documentation\02_Batch_02_Chapter_02_to_06\Cinematics\Chapter_02_Cutscene_Scripts.md,NEWLY CREATED,md,17025,6ece49e953
+Documentation\02_Batch_02_Chapter_02_to_06\Cinematics\Chapter_03_Cutscene_Scripts.md,NEWLY CREATED,md,7267,d29df3c2b6
+Documentation\02_Batch_02_Chapter_02_to_06\Cinematics\Chapter_04_Cutscene_Scripts.md,NEWLY CREATED,md,17638,e74755fe00
+Documentation\02_Batch_02_Chapter_02_to_06\Cinematics\Chapter_05_Cutscene_Scripts.md,NEWLY CREATED,md,17815,39889a4017
+Documentation\02_Batch_02_Chapter_02_to_06\Cinematics\Chapter_06_Cutscene_Scripts.md,NEWLY CREATED,md,15481,2ecd01ba60
+Documentation\02_Batch_02_Chapter_02_to_06\Systems\Component_Instructions_Batch2.md,NEWLY CREATED,md,9565,4954dc9279
+Willpower\Source\Willpower\Combat\WillCombatComponent.h,NEWLY CREATED,h,4174,7806c5fbc8
+Willpower\Source\Willpower\Combat\WillCombatComponent.cpp,NEWLY CREATED,cpp,4105,62b4310c46
+Willpower\Source\Willpower\Character\ArthurCompanion.h,NEWLY CREATED,h,1827,c72919111d
+Willpower\Source\Willpower\Character\ArthurCompanion.cpp,NEWLY CREATED,cpp,905,0f87e98fdc
+Willpower\Source\Willpower\Character\GraceCompanion.h,MODIFIED EXISTING FILE,h,2540,0fba2c3bb7
+Willpower\Source\Willpower\Character\GraceCompanion.cpp,MODIFIED EXISTING FILE,cpp,3547,bf6606e4a1
+Willpower\Source\Willpower\Character\WillMutationComponent.h,MODIFIED EXISTING FILE,h,2113,2756192050
+Willpower\Source\Willpower\Character\WillMutationComponent.cpp,MODIFIED EXISTING FILE,cpp,2291,ac5947b85c
+Willpower\Source\Willpower\Core\WillTypes.h,MODIFIED EXISTING FILE,h,3528,79ba531bb7
+Willpower\Source\Willpower\Save\WillSaveGame.h,MODIFIED EXISTING FILE,h,3150,3b64272d2a
+Scripts\Validation\generate_source_anchors.py,MODIFIED EXISTING FILE,py,116509,1e03a3eb46
+Documentation\00_Master\Batch_Plan.md,MODIFIED EXISTING FILE,md,1955,47ed731eb0
+Documentation\00_Master\Adaptation_Decision_Log.md,MODIFIED EXISTING FILE,md,4869,6f1f9e61c4
+Documentation\00_Master\Chapter_Entry_Exit_State_Ledger.md,MODIFIED EXISTING FILE,md,5020,dd0fb1ccfb
+Documentation\00_Master\Character_State_Ledger.md,MODIFIED EXISTING FILE,md,7502,afad27a4a3
+Documentation\00_Master\Complete_Game_Story_Outline_Prelude_to_Chapter_28.md,MODIFIED EXISTING FILE,md,15722,dcea4a4012
+Documentation\00_Master\Location_Continuity_Ledger.md,MODIFIED EXISTING FILE,md,4094,18b78025e7
+Documentation\00_Master\Mutation_State_Ledger.md,MODIFIED EXISTING FILE,md,3588,7218c5648b
+Documentation\00_Master\Object_Continuity_Ledger.md,MODIFIED EXISTING FILE,md,4060,c32a5992a5
+Documentation\00_Master\Timeline_Ledger.md,MODIFIED EXISTING FILE,md,3475,6be5a108da
+Documentation\00_Master\Master_System_Dependency_Graph.md,MODIFIED EXISTING FILE,md,2973,e1bbea5962
+Documentation\00_Master\Master_Content_Dependency_Graph.md,MODIFIED EXISTING FILE,md,3175,496ef10fa3
+Documentation\00_Master\Master_File_Registration_Map.md,MODIFIED EXISTING FILE,md,3253,82315111cd
+Documentation\00_Master\Runtime_Ownership_Map.md,MODIFIED EXISTING FILE,md,2870,175772deff
+Documentation\00_Master\Technical_Risk_Register.md,MODIFIED EXISTING FILE,md,3748,0b636d2849
+Documentation\00_Master\Story_Beat_Ledger.csv,MODIFIED EXISTING FILE,csv,85868,4d6507d05e
+Documentation\00_Master\Story_Beat_Ledger.md,UNCHANGED (context only),md,1326,e12bc3c0ac
+Documentation\00_Master\Will_Activity_and_Presentation_Ledger.csv,MODIFIED EXISTING FILE,csv,34448,2819bfbb6e
+Documentation\00_Master\Manuscript_Coverage_Ledger.csv,MODIFIED EXISTING FILE,csv,2511917,910271c39a
+Documentation\00_Master\Manuscript_Coverage_Ledger.md,UNCHANGED (context only),md,1199,9dfc1e3a06
+Documentation\00_Master\Source_Anchor_Registry.csv,UNCHANGED (context only),csv,997772,0ed252be2e
